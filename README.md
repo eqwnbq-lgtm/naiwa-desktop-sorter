@@ -15,7 +15,7 @@
 
 * **系统要求**：Windows 10 / Windows 11（64 位），系统自带 `.NET Framework 4`，**无需安装 Python 或任何运行库**。
 * **下载方式**：
-  1. 前往 **[Releases 最新版页面](https://github.com/eqwnbq-lgtm/naiwa-desktop-sorter/releases/latest)** 直接下载 **`派大星奶蛙整理桌面-v1.0.zip`**（也可以直接下载仓库内的 [dist/派大星奶蛙整理桌面-v1.0.zip](dist/%E6%B4%BE%E5%A4%A7%E6%98%9F%E5%A5%B6%E8%9B%99%E6%95%B4%E7%90%86%E6%A1%8C%E9%9D%A2-v1.0.zip)）。
+  1. 前往 **[Releases 最新版页面](https://github.com/eqwnbq-lgtm/naiwa-desktop-sorter/releases/latest)** 直接下载 **`NaiwaDesktopSorter-v1.0.zip`**（直链：[点击直接下载 v1.0](https://github.com/eqwnbq-lgtm/naiwa-desktop-sorter/releases/download/v1.0/NaiwaDesktopSorter-v1.0.zip)）。
   2. 解压到任意文件夹。
   3. 双击运行 **`派大星奶蛙整理桌面.exe`** 即可！
   *(首次运行若弹出“Windows 已保护你的电脑”，点击「更多信息」→「仍要运行」即可。)*
